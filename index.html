@@ -126,7 +126,7 @@ h3{font-size:1.45rem}
 /* ---------- Pestañas ---------- */
 .tab{display:none;padding:56px 0 88px;scroll-margin-top:80px}
 .tab.on{display:block}
-#inicio{padding-top:0}
+#inicio{padding-top:0;padding-bottom:0}
 .blq{margin-top:110px}
 
 /* ---------- Portada editorial ---------- */
@@ -354,6 +354,113 @@ textarea.inp{min-height:100px;resize:vertical}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}
 }
+
+/* ======== Más color ======== */
+:root{--rosa:#EFD3C8;--mostaza:#D9A441;--olivaC:#DCD9BE;--barroO:#7E3A23}
+.aviso-top{background:var(--barro)}
+.btn-pri{background:var(--barro);border-color:var(--barro)}
+.btn-pri:hover{background:var(--tinta);border-color:var(--tinta)}
+.hero-txt{background:var(--rosa)}
+.hero-txt .kicker{color:var(--barroO)}
+.hero-txt .lead,.datos-rap{color:#4a3a33}
+.franja{background:var(--oliva);color:var(--fon);border:0}
+.franja li+li::before{background:var(--mostaza)}
+.banda{padding:96px 0}
+.banda-arena{background:var(--arena)}
+.banda-rosa{background:var(--rosa)}
+.banda-oliva{background:var(--oliva);color:var(--fon)}
+#inicio .promo{margin:0}
+.promo{background:var(--barro)}
+.promo .kicker{color:#F3D9CC}
+.promo h2 em{color:var(--mostaza)}
+.promo .lead{color:#F6E6DE}
+.promo .btn-sec{background:var(--fon);color:var(--tinta);border-color:var(--fon)}
+.promo .btn-sec:hover{background:var(--mostaza);border-color:var(--mostaza);color:var(--tinta)}
+.etq{background:var(--mostaza);color:var(--tinta)}
+.etq.nuevo{background:var(--oliva);color:var(--fon)}
+.cat b::before{color:var(--barro)}
+.cat:nth-child(3n+1) .ph{background:var(--rosa)}
+.cat:nth-child(3n+2) .ph{background:var(--olivaC)}
+.filtros button[aria-pressed="true"]{background:var(--barro);border-color:var(--barro)}
+.agregar:hover{background:var(--barro);border-color:var(--barro)}
+.cab-tienda{background:var(--olivaC);box-shadow:0 0 0 100vmax var(--olivaC);clip-path:inset(0 -100vmax);margin-top:-56px;padding:56px 0 14px;margin-bottom:22px}
+#tienda .campo{border-color:var(--tinta)}
+#nosotros .dos{background:var(--arena);padding:48px 24px}
+@media(min-width:860px){#nosotros .dos{padding:64px}}
+.porque{border:0;gap:16px}
+.porque .tarj,.porque .tarj:first-child{border:0!important;padding:32px 26px!important}
+.porque .tarj:nth-child(1){background:var(--rosa)}
+.porque .tarj:nth-child(2){background:var(--olivaC)}
+.porque .tarj:nth-child(3){background:var(--mostaza)}
+.porque .tarj:nth-child(4){background:var(--oliva);color:var(--fon)}
+.porque .tarj:nth-child(4) p{color:#e8e4d2}
+.porque .tarj:nth-child(3) .ic,.porque .tarj:nth-child(4) .ic{color:inherit}
+.resena:nth-child(1){background:var(--rosa)}
+.resena:nth-child(2){background:var(--arena)}
+.resena:nth-child(3){background:var(--olivaC)}
+.resena .ini[style]{background:var(--fon)!important}
+.paso{border:0;padding:30px 28px 34px}
+.paso:nth-child(1){background:var(--rosa)}
+.paso:nth-child(2){background:var(--mostaza)}
+.paso:nth-child(3){background:var(--oliva);color:var(--fon)}
+.paso:nth-child(3)::before{color:var(--mostaza)}
+.paso:nth-child(3) p{color:#e8e4d2}
+.paso p{color:inherit}
+.faq details[open]{background:var(--arena)}
+.faq details[open] summary,.faq details[open] p{padding-left:18px}
+form.tarj,.contacto form.tarj{background:var(--rosa)}
+.contacto .btn-wa{background:var(--oliva);color:var(--fon);border-color:var(--oliva)}
+.contacto .btn-wa:hover{background:var(--tinta);border-color:var(--tinta)}
+.pie .btn-wa{background:var(--barro);border-color:var(--barro)}
+.pie-pag{background:var(--oliva)}
+.pie-pag .demo{border-color:rgba(255,255,255,.2)}
+.cajon header{background:var(--rosa)}
+
+/* ======== Más animación (una sola vez, hacia arriba) ======== */
+.titular .w{display:inline-block;opacity:0;transform:translateY(.55em);animation:sube .9s var(--ease) forwards}
+.titular .w:nth-child(1){animation-delay:.25s}.titular .w:nth-child(2){animation-delay:.32s}.titular .w:nth-child(3){animation-delay:.39s}.titular .w:nth-child(4){animation-delay:.46s}.titular .w:nth-child(5){animation-delay:.58s}.titular .w:nth-child(6){animation-delay:.65s}.titular .w:nth-child(7){animation-delay:.72s}.titular .w:nth-child(8){animation-delay:.79s}.titular .w:nth-child(9){animation-delay:.86s}
+.titular em.w{position:relative}
+.titular em.w::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.08em;background:var(--mostaza);transform:scaleX(0);transform-origin:left;animation:subraya .8s var(--ease) 1.25s forwards}
+@keyframes subraya{to{transform:scaleX(1)}}
+.hero-foto img{animation:acerca 2.2s var(--ease) both}
+@keyframes acerca{from{transform:scale(1.14)}to{transform:scale(1)}}
+.ph.rv::after{content:"";position:absolute;inset:0;z-index:3;background:var(--barro);transform-origin:top;pointer-events:none}
+.ph.rv:nth-child(3n+2)::after{background:var(--oliva)}
+.ph.rv:nth-child(3n+3)::after{background:var(--mostaza)}
+.ph.rv.in::after{animation:cortina 1s var(--ease) both;animation-delay:calc(var(--d,0ms) + 150ms)}
+@keyframes cortina{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+.cat .ph::after,.prod .ph::after{content:"";position:absolute;inset:0;z-index:3;background:var(--barro);transform-origin:top;transform:scaleY(1);pointer-events:none}
+.cat:nth-child(3n+2) .ph::after,.prod:nth-child(3n+2) .ph::after{background:var(--oliva)}
+.cat:nth-child(3n+3) .ph::after,.prod:nth-child(3n+3) .ph::after{background:var(--mostaza)}
+.cat.in .ph::after,.prod.in .ph::after{animation:cortina 1s var(--ease) both;animation-delay:calc(var(--d,0ms) + 120ms)}
+.kicker::before{transform-origin:left;transform:scaleX(0);transition:transform .9s var(--ease) .2s}
+.kicker.in::before,.hero-txt .kicker::before,.in .kicker::before{transform:scaleX(1)}
+.nav a{position:relative;border:0!important}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--barro);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav a:hover::after,.nav a[aria-current="page"]::after{transform:scaleX(1);transform-origin:left}
+.btn{position:relative;overflow:hidden;z-index:0}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--tinta);transform:translateY(101%);transition:transform .35s var(--ease)}
+.btn:hover::before{transform:none}
+.btn:hover{color:var(--fon)}
+.acciones .btn::before{display:none}
+.btn-pri:hover,.btn-sec:hover,.btn:hover{background-color:transparent}
+.btn-pri:hover{border-color:var(--tinta)}
+.promo .btn-sec::before{background:var(--mostaza)}
+.promo .btn-sec:hover{color:var(--tinta)}
+.prod{transition:transform .45s var(--ease)}
+.prod:hover{transform:translateY(-6px)}
+.agregar.ok{animation:pulso .5s var(--ease)}
+@keyframes pulso{0%{transform:scale(1)}40%{transform:scale(1.07)}100%{transform:scale(1)}}
+.cuenta.bump{animation:bump .5s var(--ease)}
+@keyframes bump{0%{transform:scale(1)}40%{transform:scale(1.45)}100%{transform:scale(1)}}
+.franja li{opacity:0;transform:translateY(14px)}
+.franja.in li{animation:sube .7s var(--ease) both}
+.franja.in li:nth-child(2){animation-delay:.12s}.franja.in li:nth-child(3){animation-delay:.24s}.franja.in li:nth-child(4){animation-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .titular .w,.franja li{opacity:1;transform:none}
+  .titular em.w::after,.kicker::before{transform:scaleX(1)}
+  .ph.rv::after,.cat .ph::after,.prod .ph::after{display:none}
+}
 </style>
 </head>
 <body>
@@ -381,7 +488,7 @@ textarea.inp{min-height:100px;resize:vertical}
     <div class="hero-foto ph rv" data-foto="fotos/portada-1" data-alt="Modelo con vestido floral de la nueva temporada" data-ic="vestido"><span class="pie-foto">Nueva temporada</span></div>
     <div class="hero-txt">
       <span class="kicker rv">Tienda de ropa en [CIUDAD]</span>
-      <h1 class="rv">Ropa que se siente <em>tuya</em> desde el primer día</h1>
+      <h1 class="titular" aria-label="Ropa que se siente tuya desde el primer día"><span class="w" aria-hidden="true">Ropa</span> <span class="w" aria-hidden="true">que</span> <span class="w" aria-hidden="true">se</span> <span class="w" aria-hidden="true">siente</span> <em class="w" aria-hidden="true">tuya</em> <span class="w" aria-hidden="true">desde</span> <span class="w" aria-hidden="true">el</span> <span class="w" aria-hidden="true">primer</span> <span class="w" aria-hidden="true">día</span></h1>
       <p class="lead rv">Vestidos, mezclilla, básicos y sudaderas para dama, caballero y niños. Elige tu talla, arma tu pedido aquí y lo apartamos para ti por WhatsApp.</p>
       <div class="cta rv">
         <a class="btn btn-pri" href="#tienda">Ver la colección</a>
@@ -399,33 +506,33 @@ textarea.inp{min-height:100px;resize:vertical}
   </div>
   <div class="franja rv"><ul><li>Tallas CH a XG</li><li>Cambios en 7 días</li><li>Apartamos por WhatsApp</li><li>Envío a domicilio</li></ul></div>
 
-  <div class="wrap">
-    <div class="blq">
+  <div class="banda banda-arena">
+    <div class="wrap">
       <div class="cabeza"><div><span class="kicker rv">Categorías</span><h2 class="rv">Compra por <em>categoría</em></h2></div><a class="enlace rv" href="#tienda">Ver todo</a></div>
       <div class="cats js-cats"></div>
     </div>
+  </div>
 
-    <div class="blq">
+  <div class="banda">
+    <div class="wrap">
       <div class="cabeza"><div><span class="kicker rv">Favoritos</span><h2 class="rv">Los más <em>pedidos</em></h2></div><a class="enlace rv" href="#tienda">Ver el catálogo</a></div>
       <div class="grid js-top"></div>
     </div>
   </div>
 
-  <div class="blq">
-    <div class="promo rv">
-      <div>
-        <span class="kicker">Promoción · <span class="mk">[VIGENCIA]</span></span>
-        <h2>La segunda playera básica <em>a mitad de precio</em></h2>
-        <p class="lead">Llévate dos playeras básicas de cualquier color y talla, y la segunda te sale a la mitad. Aplica en tienda y en pedidos por WhatsApp.</p>
-        <div class="cta"><a class="btn btn-sec" href="#tienda?cat=Playeras">Ver playeras</a></div>
-      </div>
-      <div class="ph" data-foto="fotos/promocion" data-alt="Playeras básicas dobladas" data-ic="playera"></div>
+  <div class="promo rv">
+    <div>
+      <span class="kicker">Promoción · <span class="mk">[VIGENCIA]</span></span>
+      <h2>La segunda playera básica <em>a mitad de precio</em></h2>
+      <p class="lead">Llévate dos playeras básicas de cualquier color y talla, y la segunda te sale a la mitad. Aplica en tienda y en pedidos por WhatsApp.</p>
+      <div class="cta"><a class="btn btn-sec" href="#tienda?cat=Playeras">Ver playeras</a></div>
     </div>
+    <div class="ph" data-foto="fotos/promocion" data-alt="Playeras básicas dobladas" data-ic="playera"></div>
   </div>
 
-  <div class="wrap">
-    <div class="blq">
-      <div class="cabeza"><div><span class="kicker rv">Clientes</span><h2 class="rv">Así lo <em>llevan</em></h2></div><p class="rv" style="max-width:40ch;color:var(--gris)">Fotos que nos comparten nuestros clientes. Etiquétanos en Instagram <span class="mk">[@USUARIO]</span> y sal aquí.</p></div>
+  <div class="banda banda-rosa">
+    <div class="wrap">
+      <div class="cabeza"><div><span class="kicker rv">Clientes</span><h2 class="rv">Así lo <em>llevan</em></h2></div><p class="rv" style="max-width:40ch">Fotos que nos comparten nuestros clientes. Etiquétanos en Instagram <span class="mk">[@USUARIO]</span> y sal aquí.</p></div>
       <div class="gal">
         <div class="ph rv" data-foto="fotos/cliente-1" data-alt="Cliente con su compra" data-ic="playera"></div>
         <div class="ph rv" data-foto="fotos/cliente-2" data-alt="Cliente con su compra" data-ic="vestido"></div>
@@ -439,6 +546,7 @@ textarea.inp{min-height:100px;resize:vertical}
 <!-- ============ TIENDA ============ -->
 <section class="tab" id="tienda" data-tab aria-labelledby="t-tienda">
   <div class="wrap">
+    <div class="cab-tienda">
     <span class="kicker rv">Catálogo</span>
     <h2 id="t-tienda" class="rv">La <em>colección</em></h2>
     <p class="lead rv">Elige talla y cantidad, agrega al carrito y envíanos tu pedido por WhatsApp. Te confirmamos existencias en minutos.</p>
@@ -448,6 +556,7 @@ textarea.inp{min-height:100px;resize:vertical}
       <label class="campo"><span class="sr">Ordenar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg><select class="js-orden"><option value="">Recomendados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="az">Nombre A-Z</option></select></label>
     </div>
     <div class="filtros js-filtros rv" role="group" aria-label="Filtrar por categoría"></div>
+        </div>
     <p class="res js-res" aria-live="polite"></p>
     <div class="grid js-grid"></div>
     <div class="mas"><button class="btn js-mas" type="button">Ver más</button></div>
@@ -789,7 +898,7 @@ function agregar(id,t,q){
 }
 function pintarCarro(){
   const n = carro.reduce((s,x)=>s+x.q,0), tot = carro.reduce((s,x)=>s+x.q*P[x.id].v[x.t][1],0);
-  const c=$(".js-cuenta"); c.textContent=n; c.hidden=!n;
+  const c=$(".js-cuenta"); if(+c.textContent!==n&&n){c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump');} c.textContent=n; c.hidden=!n;
   $(".js-total").textContent=dinero(tot);
   const box=$(".js-items");
   if(!carro.length){box.innerHTML=`<div class="vacio"><h3>Tu carrito está vacío</h3><p>Agrega prendas desde la tienda.</p><p style="margin-top:14px"><a class="btn btn-pri js-ir" href="#tienda">Ir a la tienda</a></p></div>`;return;}
