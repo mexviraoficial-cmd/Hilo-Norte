@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hilo Norte · Tienda de ropa en [CIUDAD] | Dama, caballero y niños</title>
+<meta name="description" content="Hilo Norte, tienda de ropa en [CIUDAD]: playeras, vestidos, mezclilla, sudaderas y accesorios para dama, caballero y niños. Arma tu pedido y envíalo por WhatsApp o visítanos en tienda.">
+<meta name="theme-color" content="#F6F1EA">
+<meta property="og:title" content="Hilo Norte · Tienda de ropa">
+<meta property="og:description" content="Ropa para dama, caballero y niños. Pide por WhatsApp o visítanos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Hilo Norte",
+  "description": "Tienda de ropa para dama, caballero y niños.",
+  "image": "img/fotos/fachada.webp",
+  "telephone": "+52 [WHATSAPP]",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[CALLE Y NÚMERO]",
+    "addressLocality": "[CIUDAD]",
+    "addressRegion": "[ESTADO]",
+    "postalCode": "[CP]",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 20.6767, "longitude": -103.3475 },
+  "hasMap": "https://maps.google.com/?q=20.6767,-103.3475",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "17:00" }
+  ],
+  "sameAs": ["[FACEBOOK]", "[INSTAGRAM]"]
+}
+</script>
+<style>
+:root{
+  --fon:#F6F1EA;      /* marfil */
+  --tinta:#1D1B18;    /* tinta */
+  --arena:#E9DFD1;    /* arena */
+  --barro:#9C4A2E;    /* barro (acento) */
+  --oliva:#5A5A3A;    /* oliva */
+  --cla:#EDE4D6;      /* fondo de fotos */
+  --gris:#6D675F;
+  --linea:rgba(29,27,24,.16);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --tit:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --txt:"Jost", "Helvetica Neue", Arial, system-ui, sans-serif;
+  /* alias que usa el script */
+  --osc:var(--tinta);--pri:var(--barro);--sec:var(--arena);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--txt);font-weight:400;color:var(--tinta);background:var(--fon);line-height:1.6;font-size:16px;padding-bottom:70px}
+@media(min-width:900px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--barro);outline-offset:3px}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--tit);font-weight:500;line-height:1.02;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--barro)}
+h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:.35em}
+h3{font-size:1.45rem}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:.74rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gris);margin-bottom:18px}
+.kicker::before{content:"";width:34px;height:1px;background:currentColor}
+.lead{font-size:1.08rem;max-width:56ch;color:#3b3833;font-weight:300}
+.mk{background:rgba(156,74,46,.1);border-bottom:1px dashed var(--barro);padding:0 .25em;font-weight:500;font-size:.92em;white-space:nowrap}
+.cabeza{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:36px}
+.cabeza h2{margin:0}
+.enlace{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+.enlace:hover{color:var(--barro)}
+
+/* ---------- Botones ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-size:.8rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  border:1px solid var(--tinta);border-radius:0;padding:1em 1.8em;background:transparent;min-height:50px;transition:background .25s var(--ease),color .25s var(--ease)}
+.btn:hover{background:var(--tinta);color:var(--fon)}
+.btn-pri{background:var(--tinta);color:var(--fon)}
+.btn-pri:hover{background:var(--barro);border-color:var(--barro)}
+.btn-wa{background:transparent}
+.btn-sec{background:var(--fon);color:var(--tinta);border-color:var(--fon)}
+.btn-sec:hover{background:transparent;color:var(--fon)}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* ---------- Encabezado ---------- */
+.aviso-top{background:var(--tinta);color:var(--fon);text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;padding:9px 12px}
+.top{position:sticky;top:0;z-index:40;background:rgba(246,241,234,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+.top .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;height:68px;gap:12px}
+@media(min-width:900px){.top .wrap{grid-template-columns:1fr auto 1fr;height:80px}}
+.logo{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1}
+@media(min-width:900px){.logo{align-items:center;grid-column:2;grid-row:1}}
+.logo b{font-family:var(--tit);font-weight:600;font-size:1.75rem;letter-spacing:.2em;text-transform:uppercase}
+.logo small{font-size:.56rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gris);margin-top:4px}
+.nav{display:none;gap:26px}
+.nav a{font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{border-color:var(--linea)}
+.nav a[aria-current="page"]{border-color:var(--tinta)}
+@media(min-width:900px){.nav{display:flex;grid-column:1;grid-row:1}}
+.acciones{display:flex;gap:6px;justify-content:flex-end}
+@media(min-width:900px){.acciones{grid-column:3}}
+.acciones .btn{border:0;padding:.5em .7em;min-height:44px;letter-spacing:.16em}
+.acciones .btn:hover{background:transparent;color:var(--barro)}
+.acciones .btn svg{width:22px;height:22px}
+.acciones .wa-txt{display:none}
+@media(min-width:1100px){.acciones .wa-txt{display:inline}}
+.carrito-btn{position:relative}
+.cuenta{position:absolute;top:2px;right:0;min-width:19px;height:19px;border-radius:99px;background:var(--barro);color:#fff;font-size:.66rem;display:grid;place-items:center;font-weight:500;padding:0 4px;letter-spacing:0}
+
+/* Barra inferior celular */
+.tabbar{position:fixed;bottom:0;left:0;right:0;z-index:45;background:var(--fon);border-top:1px solid var(--linea);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 2px;color:var(--gris);position:relative}
+.tabbar svg{width:22px;height:22px}
+.tabbar a[aria-current="page"]{color:var(--tinta)}
+.tabbar a[aria-current="page"]::after{content:"";position:absolute;top:-7px;left:30%;right:30%;height:2px;background:var(--tinta)}
+@media(min-width:900px){.tabbar{display:none}}
+
+/* ---------- Pestañas ---------- */
+.tab{display:none;padding:56px 0 88px;scroll-margin-top:80px}
+.tab.on{display:block}
+#inicio{padding-top:0}
+.blq{margin-top:110px}
+
+/* ---------- Portada editorial ---------- */
+.hero{display:grid}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:calc(100vh - 116px)}}
+.hero-foto{position:relative;min-height:62vh;background:var(--cla);overflow:hidden}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-foto .pie-foto{position:absolute;left:20px;bottom:18px;z-index:2;color:#fff;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero-txt{display:flex;flex-direction:column;justify-content:center;padding:44px 20px 20px}
+@media(min-width:900px){.hero-txt{padding:56px clamp(32px,5vw,80px)}}
+.hero h1{font-size:clamp(2.9rem,5.6vw,5.1rem);margin-bottom:.32em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.datos-rap{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:26px;font-size:.86rem;color:var(--gris)}
+.chip{display:inline-flex;align-items:center;gap:7px}
+.chip svg{width:16px;height:16px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px;max-width:420px}
+.duo .ph:first-child{aspect-ratio:3/4;border-radius:999px 999px 0 0}
+.duo .ph:last-child{aspect-ratio:3/4;margin-top:36px}
+.ph{position:relative;overflow:hidden;background:var(--cla)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.franja{border-block:1px solid var(--linea);margin-top:0}
+.franja li{display:flex;align-items:center}
+.franja li+li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--barro);margin-right:44px}
+@media(max-width:699px){.franja li+li::before{display:none}.franja ul{gap:8px 22px}}
+.franja ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 44px;padding:20px;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase}
+
+/* Hueco de foto que falta */
+.falta{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:10px;background:var(--cla);color:var(--gris)}
+.falta svg{width:34%;max-width:96px;height:auto;opacity:.5}
+.falta span{font-size:.68rem;letter-spacing:.06em;opacity:.8;word-break:break-all}
+
+/* ---------- Categorías ---------- */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 16px}
+@media(min-width:700px){.cats{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1050px){.cats{grid-template-columns:repeat(5,1fr);gap:40px 22px}}
+.cat{text-decoration:none;display:block;counter-increment:cat}
+.cats{counter-reset:cat}
+.cat .ph{aspect-ratio:3/4}
+.cat:hover .ph img{transform:scale(1.05)}
+.cat b{display:flex;align-items:baseline;gap:10px;font-family:var(--tit);font-weight:500;font-size:1.45rem;margin-top:12px;line-height:1.1}
+.cat b::before{content:counter(cat,decimal-leading-zero);font-family:var(--txt);font-size:.7rem;letter-spacing:.14em;color:var(--barro)}
+.cat small{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin-top:2px}
+
+/* ---------- Tarjetas de producto ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr);gap:48px 22px}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(4,1fr)}}
+.prod{display:flex;flex-direction:column}
+.prod .ph{aspect-ratio:4/5}
+.prod:hover .ph img{transform:scale(1.04)}
+.etq{position:absolute;top:12px;left:12px;z-index:2;background:var(--fon);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;padding:.45em .8em;font-weight:500}
+.etq.nuevo{background:var(--tinta);color:var(--fon)}
+.prod .cuerpo{padding:14px 0 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.prod .cat-n{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+.prod h3{font-size:1.32rem;line-height:1.1}
+.precio{font-size:1rem;font-weight:500;letter-spacing:.04em}
+.precio s{font-weight:300;color:var(--gris);margin-left:6px}
+.prod .ctrl{margin-top:auto;padding-top:10px;display:grid;grid-template-columns:1fr auto;gap:8px}
+.prod select{grid-column:1/-1;border:0;border-bottom:1px solid var(--tinta);border-radius:0;padding:.5em .1em;background:transparent;min-height:42px;width:100%;font-size:.9rem;cursor:pointer}
+.cant{display:flex;align-items:center;border:1px solid var(--linea);background:transparent}
+.cant button{border:0;background:none;width:34px;height:42px;font-size:1.05rem;cursor:pointer}
+.cant input{width:30px;text-align:center;border:0;-moz-appearance:textfield;background:none;font-size:.95rem}
+.cant input::-webkit-outer-spin-button,.cant input::-webkit-inner-spin-button{-webkit-appearance:none}
+.agregar{border:1px solid var(--tinta);background:var(--tinta);color:var(--fon);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;min-height:44px;padding:0 1em;transition:background .2s var(--ease)}
+.agregar:hover{background:var(--barro);border-color:var(--barro)}
+.agregar.ok{background:var(--oliva);border-color:var(--oliva)}
+@media(max-width:460px){.prod .ctrl{grid-template-columns:1fr}.cant{justify-content:space-between}.cant input{flex:1}}
+
+/* ---------- Promoción ---------- */
+.promo{display:grid;background:var(--tinta);color:var(--fon)}
+@media(min-width:860px){.promo{grid-template-columns:1fr 1fr;min-height:560px}}
+.promo>div:first-child{padding:56px 24px;display:flex;flex-direction:column;justify-content:center}
+@media(min-width:860px){.promo>div:first-child{padding:72px clamp(32px,6vw,96px)}}
+.promo .kicker{color:#cfc6b8}
+.promo h2{color:var(--fon);font-size:clamp(2.4rem,5vw,4rem)}
+.promo h2 em{color:#E2A88E}
+.promo .lead{color:#d9d1c4}
+.promo .mk{background:rgba(255,255,255,.08);border-color:#E2A88E}
+.promo .ph{min-height:340px}
+.promo .ph img{position:absolute;inset:0}
+.promo .cta{margin-top:30px}
+
+/* ---------- Galería ---------- */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:860px){.gal{grid-template-columns:1.3fr 1fr 1fr 1.3fr;align-items:end}}
+.gal .ph{aspect-ratio:3/4}
+@media(min-width:860px){.gal .ph:nth-child(2),.gal .ph:nth-child(3){aspect-ratio:1}}
+.gal .ph:hover img{transform:scale(1.04)}
+
+/* ---------- Tienda ---------- */
+.barra{display:grid;gap:12px;margin:26px 0 18px}
+@media(min-width:800px){.barra{grid-template-columns:1fr 220px 240px;gap:24px}}
+.campo{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--tinta);min-height:50px}
+.campo svg{width:19px;height:19px;flex:none;opacity:.7}
+.campo input,.campo select{border:0;background:none;width:100%;padding:.6em 0;outline:none;font-size:.95rem;cursor:pointer}
+.campo input{cursor:text}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:thin}
+.filtros button{flex:none;border:1px solid var(--linea);border-radius:99px;background:transparent;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:.6em 1.2em;cursor:pointer;min-height:40px}
+.filtros button:hover{border-color:var(--tinta)}
+.filtros button[aria-pressed="true"]{background:var(--tinta);color:var(--fon);border-color:var(--tinta)}
+.res{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin:6px 0 26px}
+.vacio{text-align:center;padding:56px 16px;border:1px solid var(--linea)}
+.vacio p{color:var(--gris);margin-top:6px}
+.mas{display:flex;justify-content:center;margin-top:48px}
+
+/* ---------- Nosotros ---------- */
+.dos{display:grid;gap:40px;align-items:center}
+@media(min-width:860px){.dos{grid-template-columns:1fr 1fr;gap:80px}}
+.dos .ph{aspect-ratio:4/5;border-radius:999px 999px 0 0;max-width:480px;width:100%;margin-inline:auto}
+.porque{display:grid;gap:0;border-top:1px solid var(--linea)}
+@media(min-width:700px){.porque{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1050px){.porque{grid-template-columns:repeat(4,1fr)}}
+.tarj{padding:28px 24px 28px 0}
+.porque .tarj{border-bottom:1px solid var(--linea)}
+@media(min-width:1050px){.porque .tarj{border-bottom:0;border-right:1px solid var(--linea);padding:32px 28px}.porque .tarj:first-child{padding-left:0}.porque .tarj:last-child{border-right:0}}
+.tarj .ic{width:40px;height:40px;display:grid;place-items:center;margin-bottom:16px;color:var(--barro)}
+.tarj .ic svg{width:30px;height:30px;stroke-width:1.6}
+.tarj p{margin-top:8px;color:#4a463f;font-weight:300}
+.resenas{display:grid;gap:22px}
+@media(min-width:800px){.resenas{grid-template-columns:repeat(3,1fr)}}
+.resena{background:#fff;padding:30px;display:flex;flex-direction:column;gap:14px}
+.resena p{font-family:var(--tit);font-size:1.3rem;font-style:italic;line-height:1.3}
+.resena .quien{display:flex;align-items:center;gap:12px;order:2}
+.ini{width:42px;height:42px;border-radius:50%;background:var(--arena);color:var(--tinta);display:grid;place-items:center;font-family:var(--tit);font-weight:600;font-size:1.25rem;flex:none}
+.resena .ini[style]{background:var(--arena)!important;color:var(--tinta)!important}
+.estrellas{color:var(--barro);letter-spacing:3px;font-size:.85rem}
+.ejemplo{order:3;align-self:flex-start;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gris);border:1px dashed var(--linea);padding:.3em .7em}
+.marcas{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--linea);border-left:1px solid var(--linea)}
+@media(min-width:800px){.marcas{grid-template-columns:repeat(5,1fr)}}
+.marca{min-height:110px;display:grid;place-items:center;border-right:1px solid var(--linea);border-bottom:1px solid var(--linea);font-family:var(--tit);font-size:1.25rem;letter-spacing:.08em;padding:10px;text-align:center;color:var(--gris)}
+
+/* ---------- Cómo pedir ---------- */
+.pasos{display:grid;gap:40px;counter-reset:p}
+@media(min-width:800px){.pasos{grid-template-columns:repeat(3,1fr);gap:48px}}
+.paso{counter-increment:p;border-top:1px solid var(--tinta);padding-top:22px}
+.paso::before{content:counter(p,decimal-leading-zero);display:block;font-family:var(--tit);font-style:italic;font-size:4.2rem;line-height:1;color:var(--barro);margin-bottom:14px}
+.paso p{margin-top:8px;color:#4a463f;font-weight:300}
+.faq{max-width:860px;border-top:1px solid var(--linea)}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{cursor:pointer;font-family:var(--tit);font-size:1.4rem;padding:22px 48px 22px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;border-right:1px solid var(--tinta);border-bottom:1px solid var(--tinta);transform:translateY(-70%) rotate(45deg);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.faq details p{padding:0 0 24px;color:#4a463f;font-weight:300;max-width:70ch}
+
+/* ---------- Contacto ---------- */
+.contacto{display:grid;gap:36px}
+@media(min-width:900px){.contacto{grid-template-columns:1fr 1fr;gap:56px}}
+.datos{display:grid;gap:22px;align-content:start}
+.contacto .tarj{padding:0}
+.dato{display:flex;gap:16px;align-items:flex-start;padding-bottom:18px;border-bottom:1px solid var(--linea)}
+.dato:last-child{border-bottom:0}
+.dato b{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.dato .ic{width:38px;height:38px;flex:none;border:1px solid var(--linea);border-radius:50%;display:grid;place-items:center;color:var(--barro)}
+.dato .ic svg{width:18px;height:18px}
+.horario{width:100%;border-collapse:collapse;margin-top:6px;font-size:.95rem}
+.horario td{padding:4px 0;border-bottom:1px solid var(--linea)}
+.horario td:last-child{text-align:right}
+.horario tr.hoy td{color:var(--barro);font-weight:500}
+.mapa{aspect-ratio:4/3;background:var(--cla);filter:grayscale(.35)}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+.fachada{aspect-ratio:16/10}
+form.tarj,.contacto form.tarj{display:grid;gap:16px;background:#fff;padding:30px}
+form.tarj h3{font-size:1.8rem}
+label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.inp{width:100%;border:0;border-bottom:1px solid var(--tinta);border-radius:0;padding:.7em 0;background:transparent;min-height:46px;font-size:1rem;outline:none}
+.inp:focus{border-color:var(--barro)}
+textarea.inp{min-height:100px;resize:vertical}
+.err{color:#A12A1F;font-size:.82rem;min-height:1.2em}
+
+/* ---------- Carrito ---------- */
+.velo{position:fixed;inset:0;background:rgba(29,27,24,.4);z-index:60;opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}
+.velo.on{opacity:1;pointer-events:auto}
+.cajon{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--fon);z-index:61;display:flex;flex-direction:column;transform:translateX(104%);transition:transform .45s var(--ease);visibility:hidden}
+.cajon.on{transform:none;visibility:visible}
+.cajon header{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--linea)}
+.cajon header h2{font-size:2rem;margin:0}
+.cerrar{width:44px;height:44px;border:1px solid var(--linea);border-radius:50%;background:transparent;cursor:pointer;font-size:1.3rem;line-height:1}
+.items{flex:1;overflow-y:auto;padding:16px 24px;display:grid;gap:16px;align-content:start}
+.item{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--linea)}
+.item .ph{width:72px;height:90px}
+.item b{display:block;font-family:var(--tit);font-weight:500;font-size:1.15rem;line-height:1.1}
+.item small{color:var(--gris);font-size:.82rem}
+.item .falta span{display:none}
+.item .quitar{border:0;background:none;text-decoration:underline;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;padding:6px 0;color:var(--gris)}
+.item .cant button{width:28px;height:34px}
+.item .cant input{width:26px}
+.pie{border-top:1px solid var(--linea);padding:18px 24px calc(18px + env(safe-area-inset-bottom));display:grid;gap:12px;background:#fff}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--tit);font-size:1.7rem}
+.entrega{display:flex;gap:8px}
+.entrega label{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--linea);padding:.6em;cursor:pointer;font-size:.68rem;min-height:46px;text-align:center}
+.entrega input{accent-color:var(--tinta)}
+.entrega label:has(input:checked){border-color:var(--tinta);background:var(--fon)}
+.pie .inp{background:transparent}
+.pie .btn-wa{background:var(--tinta);color:var(--fon)}
+.pie .btn-wa:hover{background:var(--barro);border-color:var(--barro)}
+
+/* Aviso flotante */
+.aviso{position:fixed;left:50%;bottom:88px;transform:translate(-50%,16px);background:var(--tinta);color:var(--fon);font-size:.82rem;letter-spacing:.06em;padding:.9em 1.4em;z-index:70;opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease);max-width:calc(100% - 32px);text-align:center}
+.aviso.on{opacity:1;transform:translate(-50%,0)}
+.cajon.on~.aviso{bottom:auto;top:90px}
+@media(min-width:900px){.aviso{bottom:32px}}
+
+/* ---------- Pie ---------- */
+.pie-pag{background:var(--tinta);color:#d9d1c4;padding:72px 0 36px}
+.pie-pag .wrap{display:grid;gap:32px}
+@media(min-width:800px){.pie-pag .wrap{grid-template-columns:1.5fr 1fr 1fr}}
+.pie-pag a{color:var(--fon);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.pie-pag h3{font-family:var(--txt);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:14px;font-weight:500}
+.pie-pag ul{list-style:none;display:grid;gap:8px}
+.pie-pag .marca-pie{font-family:var(--tit);font-weight:600;font-size:2.2rem;letter-spacing:.2em;color:#fff;text-transform:uppercase;line-height:1}
+.demo{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:20px;font-size:.8rem;opacity:.75}
+
+/* ---------- Animaciones ---------- */
+@keyframes sube{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes despliega{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes descubre{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.logo{animation:despliega 1.1s var(--ease) both}
+.nav a,.acciones>*{animation:sube .7s var(--ease) both}
+.nav a:nth-child(1){animation-delay:.2s}.nav a:nth-child(2){animation-delay:.27s}.nav a:nth-child(3){animation-delay:.34s}.nav a:nth-child(4){animation-delay:.41s}.nav a:nth-child(5){animation-delay:.48s}
+.acciones>*:nth-child(1){animation-delay:.5s}.acciones>*:nth-child(2){animation-delay:.57s}
+.rv{opacity:0;transform:translateY(28px)}
+.rv.in{animation:sube .9s var(--ease) both;animation-delay:var(--d,0ms)}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a href="#contenido" class="sr">Saltar al contenido</a>
+
+<div class="aviso-top">Apartamos tu pedido por WhatsApp · Cambios en 7 días</div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Hilo Norte, ir al inicio"><b>Hilo Norte</b><small>Ropa &amp; accesorios</small></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#inicio">Inicio</a><a href="#tienda">Tienda</a><a href="#nosotros">Nosotros</a><a href="#como-pedir">Cómo pedir</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="acciones">
+      <a class="btn js-wa" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg><span class="wa-txt">WhatsApp</span></a>
+      <button class="btn carrito-btn js-abrir" type="button" aria-label="Abrir carrito"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cuenta js-cuenta" hidden>0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ============ INICIO ============ -->
+<section class="tab" id="inicio" data-tab aria-label="Inicio">
+  <div class="hero">
+    <div class="hero-foto ph rv" data-foto="fotos/portada-1" data-alt="Modelo con vestido floral de la nueva temporada" data-ic="vestido"><span class="pie-foto">Nueva temporada</span></div>
+    <div class="hero-txt">
+      <span class="kicker rv">Tienda de ropa en [CIUDAD]</span>
+      <h1 class="rv">Ropa que se siente <em>tuya</em> desde el primer día</h1>
+      <p class="lead rv">Vestidos, mezclilla, básicos y sudaderas para dama, caballero y niños. Elige tu talla, arma tu pedido aquí y lo apartamos para ti por WhatsApp.</p>
+      <div class="cta rv">
+        <a class="btn btn-pri" href="#tienda">Ver la colección</a>
+        <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg>Pedir por WhatsApp</a>
+      </div>
+      <div class="datos-rap rv">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>[COLONIA], [CIUDAD]</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="js-abierto">Lun a sáb 10:00 a 20:00</span></span>
+      </div>
+      <div class="duo">
+        <div class="ph rv" data-foto="fotos/portada-2" data-alt="Mezclilla doblada en la tienda" data-ic="pantalon"></div>
+        <div class="ph rv" data-foto="fotos/portada-3" data-alt="Clienta eligiendo ropa en el perchero" data-ic="gancho"></div>
+      </div>
+    </div>
+  </div>
+  <div class="franja rv"><ul><li>Tallas CH a XG</li><li>Cambios en 7 días</li><li>Apartamos por WhatsApp</li><li>Envío a domicilio</li></ul></div>
+
+  <div class="wrap">
+    <div class="blq">
+      <div class="cabeza"><div><span class="kicker rv">Categorías</span><h2 class="rv">Compra por <em>categoría</em></h2></div><a class="enlace rv" href="#tienda">Ver todo</a></div>
+      <div class="cats js-cats"></div>
+    </div>
+
+    <div class="blq">
+      <div class="cabeza"><div><span class="kicker rv">Favoritos</span><h2 class="rv">Los más <em>pedidos</em></h2></div><a class="enlace rv" href="#tienda">Ver el catálogo</a></div>
+      <div class="grid js-top"></div>
+    </div>
+  </div>
+
+  <div class="blq">
+    <div class="promo rv">
+      <div>
+        <span class="kicker">Promoción · <span class="mk">[VIGENCIA]</span></span>
+        <h2>La segunda playera básica <em>a mitad de precio</em></h2>
+        <p class="lead">Llévate dos playeras básicas de cualquier color y talla, y la segunda te sale a la mitad. Aplica en tienda y en pedidos por WhatsApp.</p>
+        <div class="cta"><a class="btn btn-sec" href="#tienda?cat=Playeras">Ver playeras</a></div>
+      </div>
+      <div class="ph" data-foto="fotos/promocion" data-alt="Playeras básicas dobladas" data-ic="playera"></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="blq">
+      <div class="cabeza"><div><span class="kicker rv">Clientes</span><h2 class="rv">Así lo <em>llevan</em></h2></div><p class="rv" style="max-width:40ch;color:var(--gris)">Fotos que nos comparten nuestros clientes. Etiquétanos en Instagram <span class="mk">[@USUARIO]</span> y sal aquí.</p></div>
+      <div class="gal">
+        <div class="ph rv" data-foto="fotos/cliente-1" data-alt="Cliente con su compra" data-ic="playera"></div>
+        <div class="ph rv" data-foto="fotos/cliente-2" data-alt="Cliente con su compra" data-ic="vestido"></div>
+        <div class="ph rv" data-foto="fotos/cliente-3" data-alt="Cliente con su compra" data-ic="sudadera"></div>
+        <div class="ph rv" data-foto="fotos/cliente-4" data-alt="Cliente con su compra" data-ic="chamarra"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIENDA ============ -->
+<section class="tab" id="tienda" data-tab aria-labelledby="t-tienda">
+  <div class="wrap">
+    <span class="kicker rv">Catálogo</span>
+    <h2 id="t-tienda" class="rv">La <em>colección</em></h2>
+    <p class="lead rv">Elige talla y cantidad, agrega al carrito y envíanos tu pedido por WhatsApp. Te confirmamos existencias en minutos.</p>
+    <div class="barra rv">
+      <label class="campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr">Buscar</span><input type="search" class="js-buscar" placeholder="Buscar playera, vestido, jeans…" autocomplete="off"></label>
+      <label class="campo"><span class="sr">Para quién</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><select class="js-pub"><option value="">Para todos</option><option>Dama</option><option>Caballero</option><option>Niños</option><option>Unisex</option></select></label>
+      <label class="campo"><span class="sr">Ordenar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg><select class="js-orden"><option value="">Recomendados</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="az">Nombre A-Z</option></select></label>
+    </div>
+    <div class="filtros js-filtros rv" role="group" aria-label="Filtrar por categoría"></div>
+    <p class="res js-res" aria-live="polite"></p>
+    <div class="grid js-grid"></div>
+    <div class="mas"><button class="btn js-mas" type="button">Ver más</button></div>
+  </div>
+</section>
+
+<!-- ============ NOSOTROS ============ -->
+<section class="tab" id="nosotros" data-tab aria-labelledby="t-nos">
+  <div class="wrap">
+    <div class="dos">
+      <div>
+        <span class="kicker rv">Nuestra historia</span>
+        <h2 id="t-nos" class="rv">Ropa bonita, a precio <em>de barrio</em></h2>
+        <p class="lead rv">Hilo Norte nació en <span class="mk">[AÑO]</span> como un pequeño local en <span class="mk">[COLONIA]</span>. Empezamos con playeras y mezclilla, y hoy surtimos ropa para toda la familia.</p>
+        <p class="rv" style="margin-top:14px">Escogemos cada prenda pensando en que dure, se sienta cómoda y se vea bien sin costar de más. Si no te queda, la cambias. Así de simple.</p>
+      </div>
+      <div class="ph rv" data-foto="fotos/nosotros" data-alt="Interior de la tienda Hilo Norte" data-ic="gancho"></div>
+    </div>
+
+    <div class="blq">
+      <span class="kicker rv">Por qué elegirnos</span>
+      <h2 class="rv">Lo que nos piden que <em>no cambiemos</em></h2>
+      <div class="porque">
+        <div class="tarj rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><h3>Tallas de CH a XG</h3><p>La mayoría de los modelos los tenemos en todas las tallas, también en niños.</p></div>
+        <div class="tarj rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg></div><h3>Cambios fáciles</h3><p>Si la talla no te quedó, la cambias en tienda en los siguientes 7 días con tu ticket.</p></div>
+        <div class="tarj rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Apartamos tu pedido</h3><p>Pide por WhatsApp y pasa por él, o te lo llevamos a domicilio <span class="mk">[ZONA DE ENTREGA]</span>.</p></div>
+        <div class="tarj rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><h3>Novedades cada semana</h3><p>Llegan modelos nuevos seguido. Síguenos en redes para enterarte primero.</p></div>
+      </div>
+    </div>
+
+    <div class="blq">
+      <span class="kicker rv">Reseñas</span>
+      <h2 class="rv">Lo que dicen <em>nuestros clientes</em></h2>
+      <p class="rv" style="margin-bottom:20px">Estas tres tarjetas son de ejemplo para mostrar el diseño. En una tienda real van las reseñas de Google tal cual.</p>
+      <div class="resenas">
+        <article class="resena rv"><div class="quien"><span class="ini" aria-hidden="true">A</span><div><b>[NOMBRE DE CLIENTE]</b><div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div></div></div><p>[Texto de la reseña real de Google]</p><span class="ejemplo">Reseña de ejemplo</span></article>
+        <article class="resena rv"><div class="quien"><span class="ini" aria-hidden="true" style="background:var(--sec);color:var(--osc)">B</span><div><b>[NOMBRE DE CLIENTE]</b><div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div></div></div><p>[Texto de la reseña real de Google]</p><span class="ejemplo">Reseña de ejemplo</span></article>
+        <article class="resena rv"><div class="quien"><span class="ini" aria-hidden="true" style="background:var(--osc)">C</span><div><b>[NOMBRE DE CLIENTE]</b><div class="estrellas" aria-label="5 de 5 estrellas">★★★★★</div></div></div><p>[Texto de la reseña real de Google]</p><span class="ejemplo">Reseña de ejemplo</span></article>
+      </div>
+      <div class="mas rv"><a class="btn" href="[ENLACE A RESEÑAS DE GOOGLE]" target="_blank" rel="noopener">Ver todas en Google</a></div>
+    </div>
+
+    <div class="blq">
+      <span class="kicker rv">Marcas</span>
+      <h2 class="rv">Marcas que manejamos</h2>
+      <div class="marcas rv"><div class="marca">[MARCA 1]</div><div class="marca">[MARCA 2]</div><div class="marca">[MARCA 3]</div><div class="marca">[MARCA 4]</div><div class="marca">[MARCA 5]</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO PEDIR ============ -->
+<section class="tab" id="como-pedir" data-tab aria-labelledby="t-como">
+  <div class="wrap">
+    <span class="kicker rv">Fácil y rápido</span>
+    <h2 id="t-como" class="rv">Cómo <em>pedir</em></h2>
+    <p class="lead rv" style="margin-bottom:40px">Tres pasos y tu ropa queda apartada.</p>
+    <div class="pasos">
+      <div class="paso rv"><h3>Elige tus prendas</h3><p>Entra a la Tienda, escoge talla y cantidad y presiona "Agregar". Tu carrito se guarda aunque cierres la página.</p></div>
+      <div class="paso rv"><h3>Envía tu pedido</h3><p>Abre el carrito, escribe tu nombre, elige si pasas a la tienda o lo quieres a domicilio y presiona "Enviar por WhatsApp".</p></div>
+      <div class="paso rv"><h3>Recibe o recoge</h3><p>Te confirmamos existencias y el total. Pagas al recoger en tienda o al recibir tu pedido.</p></div>
+    </div>
+    <div class="blq">
+      <span class="kicker rv">Dudas</span>
+      <h2 class="rv">Preguntas frecuentes</h2>
+      <div class="faq">
+        <details class="rv"><summary>¿Cómo sé qué talla pedir?</summary><p>Escríbenos tu estatura y la talla que usas normalmente y te recomendamos. También te podemos mandar medidas de la prenda.</p></details>
+        <details class="rv"><summary>¿Puedo cambiar una prenda?</summary><p>Sí, en los siguientes 7 días con tu ticket, siempre que la prenda esté sin usar y con etiqueta.</p></details>
+        <details class="rv"><summary>¿Hacen envíos a domicilio?</summary><p>Sí, en <span class="mk">[ZONA DE ENTREGA]</span>. El costo de envío es de <span class="mk">[COSTO]</span>; te lo confirmamos al recibir tu pedido.</p></details>
+        <details class="rv"><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo, tarjeta y transferencia <span class="mk">[CONFIRMAR]</span>.</p></details>
+        <details class="rv"><summary>¿Los precios son los mismos en tienda?</summary><p>Sí, los precios de la página son los mismos que en tienda. Las promociones tienen vigencia indicada.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="tab" id="contacto" data-tab aria-labelledby="t-con">
+  <div class="wrap">
+    <span class="kicker rv">Contacto</span>
+    <h2 id="t-con" class="rv"><em>Visítanos</em> o escríbenos</h2>
+    <div class="contacto">
+      <div class="datos">
+        <div class="ph fachada rv" data-foto="fotos/fachada" data-alt="Fachada de la tienda Hilo Norte" data-ic="tienda"></div>
+        <div class="tarj rv datos">
+          <div class="dato"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><b>Dirección</b><br>[CALLE Y NÚMERO], [COLONIA], [CIUDAD], [ESTADO]</div></div>
+          <div class="dato"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span><div><b>WhatsApp</b><br><a class="js-wa" href="#" target="_blank" rel="noopener">[WHATSAPP]</a></div></div>
+          <div class="dato"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span><div><b>Redes</b><br><a href="[FACEBOOK]" target="_blank" rel="noopener">Facebook</a> · <a href="[INSTAGRAM]" target="_blank" rel="noopener">Instagram</a></div></div>
+          <div class="dato"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div style="flex:1"><b>Horario</b>
+            <table class="horario js-horario"><tbody>
+              <tr data-d="1"><td>Lunes</td><td>10:00 a 20:00</td></tr><tr data-d="2"><td>Martes</td><td>10:00 a 20:00</td></tr><tr data-d="3"><td>Miércoles</td><td>10:00 a 20:00</td></tr><tr data-d="4"><td>Jueves</td><td>10:00 a 20:00</td></tr><tr data-d="5"><td>Viernes</td><td>10:00 a 20:00</td></tr><tr data-d="6"><td>Sábado</td><td>10:00 a 21:00</td></tr><tr data-d="0"><td>Domingo</td><td>11:00 a 17:00</td></tr>
+            </tbody></table></div></div>
+        </div>
+      </div>
+      <div class="datos">
+        <div class="mapa rv"><iframe title="Mapa de ubicación de Hilo Norte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://maps.google.com/maps?q=20.6767,-103.3475&z=17&output=embed"></iframe></div>
+        <a class="btn btn-pri rv" href="https://www.google.com/maps/dir/?api=1&destination=20.6767,-103.3475" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>Cómo llegar</a>
+        <form class="tarj rv js-form" novalidate>
+          <h3>Escríbenos</h3>
+          <div><label for="f-nom">Tu nombre</label><input id="f-nom" class="inp" name="nombre" autocomplete="name" required minlength="2"><div class="err" id="e-nom"></div></div>
+          <div><label for="f-msg">¿En qué te ayudamos?</label><textarea id="f-msg" class="inp" name="mensaje" required minlength="5" placeholder="Ej.: ¿Tienen el vestido midi en talla M?"></textarea><div class="err" id="e-msg"></div></div>
+          <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie-pag">
+  <div class="wrap">
+    <div><p class="marca-pie">Hilo Norte</p><p style="margin-top:12px">Ropa para dama, caballero y niños en [CIUDAD].</p></div>
+    <div><h3>Secciones</h3><ul><li><a href="#tienda">Tienda</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#como-pedir">Cómo pedir</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div><h3>Visítanos</h3><p>[CALLE Y NÚMERO], [COLONIA]<br>Lun a vie 10:00 a 20:00<br>Sáb 10:00 a 21:00 · Dom 11:00 a 17:00</p></div>
+    <p class="demo">Sitio de ejemplo: la tienda, los productos y los precios son ficticios. Los datos entre corchetes se reemplazan por los del negocio real.</p>
+  </div>
+</footer>
+
+<!-- Barra de pestañas (celular) -->
+<nav class="tabbar" aria-label="Secciones">
+  <a href="#inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Inicio</a>
+  <a href="#tienda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l-5 3 2 5 3-1v11h8V10l3 1 2-5-5-3a4 4 0 0 1-8 0z"/></svg>Tienda</a>
+  <a href="#nosotros"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.2A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.8C20 15.4 12 20 12 20z"/></svg>Nosotros</a>
+  <a href="#como-pedir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Cómo pedir</a>
+  <a href="#contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Contacto</a>
+</nav>
+
+<!-- Carrito -->
+<div class="velo js-velo"></div>
+<aside class="cajon js-cajon" aria-label="Carrito" aria-hidden="true">
+  <header><h2>Tu pedido</h2><button class="cerrar js-cerrar" type="button" aria-label="Cerrar carrito">×</button></header>
+  <div class="items js-items"></div>
+  <div class="pie">
+    <div class="total"><span>Total</span><span class="js-total">$0</span></div>
+    <div><label for="c-nom">Tu nombre</label><input id="c-nom" class="inp js-cnom" autocomplete="name" placeholder="Para apartar tu pedido"></div>
+    <div class="entrega" role="radiogroup" aria-label="Tipo de entrega">
+      <label><input type="radio" name="entrega" value="Recojo en tienda" checked>Recojo en tienda</label>
+      <label><input type="radio" name="entrega" value="Envío a domicilio">Envío a domicilio</label>
+    </div>
+    <div class="err js-cerr"></div>
+    <button class="btn btn-wa js-enviar" type="button">Enviar pedido por WhatsApp</button>
+  </div>
+</aside>
+<div class="aviso js-aviso" role="status" aria-live="polite"></div>
+
+<script>
+/* ======== Configuración del negocio ======== */
+const WHATSAPP = "520000000000";   // [WHATSAPP] 52 + 10 dígitos
+const NEGOCIO  = "Hilo Norte";
+
+/* ======== Íconos de ropa (se muestran cuando falta la foto) ======== */
+const IC = {
+  playera:'<path d="M22 14l14-8c2 6 6 9 12 9s10-3 12-9l14 8 14 18-14 8-6-6v52H34V34l-6 6-14-8z"/>',
+  blusa:'<path d="M30 10l10-4c2 7 4 10 8 10s6-3 8-10l10 4 10 26-10 4v50H30V40l-10-4z"/><path d="M48 16v20"/>',
+  vestido:'<path d="M38 6h20l-2 16 8 10-6 4 16 54H22l16-54-6-4 8-10z"/>',
+  pantalon:'<path d="M28 8h40l6 82H56l-8-56-8 56H22z"/><path d="M28 18h40"/>',
+  sudadera:'<path d="M34 12c4-6 24-6 28 0l20 14 6 40-12 2-4-28v50H32V40l-4 28-12-2 6-40z"/><path d="M40 12c2 10 14 10 16 0M38 70h20"/>',
+  chamarra:'<path d="M34 8l14 6 14-6 22 16 4 46-12 2-4-30v48H32V42l-4 30-12-2 4-46z"/><path d="M48 14v76"/>',
+  falda:'<path d="M32 14h32l18 70H14z"/><path d="M32 24h32"/>',
+  short:'<path d="M24 20h48l6 48H54l-6-24-6 24H18z"/><path d="M24 30h48"/>',
+  ninos:'<path d="M30 22l10-6c2 4 5 6 8 6s6-2 8-6l10 6 10 14-10 6-4-4v38H34V38l-4 4-10-6z"/><circle cx="48" cy="56" r="6"/>',
+  gorra:'<path d="M18 60c0-20 12-34 30-34s30 14 30 34z"/><path d="M48 60h40c0 6-6 8-16 8H48"/><path d="M48 26v-4"/>',
+  bolsa:'<path d="M20 34h56l-6 54H26z"/><path d="M34 34v-6a14 14 0 0 1 28 0v6"/>',
+  tenis:'<path d="M10 70l4-28c8 0 14 4 20 4l8-10 12 12c8 4 22 6 30 10 4 2 4 12 0 12z"/><path d="M10 78h68"/>',
+  gancho:'<path d="M48 22a8 8 0 1 1 8 8c-3 0-8 2-8 6v4L12 62c-3 2-2 6 2 6h68c4 0 5-4 2-6L48 40"/>',
+  tienda:'<path d="M14 40l6-24h56l6 24"/><path d="M14 40c0 6 6 8 11 8s11-2 11-8c0 6 6 8 12 8s12-2 12-8c0 6 6 8 11 8s11-2 11-8"/><path d="M20 48v38h56V48M40 86V64h16v22"/>'
+};
+const svgIc = k => `<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${IC[k]||IC.gancho}</svg>`;
+
+/* ======== Categorías ======== */
+const CATS = [
+  {n:"Playeras",ic:"playera",f:"playeras"},
+  {n:"Blusas",ic:"blusa",f:"blusas"},
+  {n:"Vestidos",ic:"vestido",f:"vestidos"},
+  {n:"Mezclilla",ic:"pantalon",f:"mezclilla"},
+  {n:"Sudaderas",ic:"sudadera",f:"sudaderas"},
+  {n:"Chamarras",ic:"chamarra",f:"chamarras"},
+  {n:"Faldas y shorts",ic:"falda",f:"faldas-y-shorts"},
+  {n:"Niños",ic:"ninos",f:"ninos"},
+  {n:"Accesorios",ic:"bolsa",f:"accesorios"},
+  {n:"Calzado",ic:"tenis",f:"calzado"}
+];
+const icDe = c => (CATS.find(x=>x.n===c)||{}).ic;
+
+/* ======== Catálogo (ficticio) ======== 
+   n=nombre, c=categoría, g=para quién, f=foto (img/productos/f.webp o .jpg),
+   v=[talla, precio], a=precio anterior, t=1 más pedido, nu=1 nuevo */
+const T = (p,ts="CH,M,G,XG",extra={}) => ts.split(",").map(t=>[t,p+(extra[t]||0)]);
+const P = [
+ {n:"Playera básica cuello redondo",c:"Playeras",g:"Unisex",v:T(149,"CH,M,G,XG",{XG:20}),t:1},
+ {n:"Playera oversize lisa",c:"Playeras",g:"Unisex",v:T(229),t:1},
+ {n:"Playera estampada retro",c:"Playeras",g:"Caballero",v:T(259),nu:1},
+ {n:"Playera tipo polo piqué",c:"Playeras",g:"Caballero",v:T(329)},
+ {n:"Playera manga larga rib",c:"Playeras",g:"Dama",v:T(199,"CH,M,G")},
+ {n:"Blusa de lino con botones",c:"Blusas",g:"Dama",v:T(389,"CH,M,G"),t:1},
+ {n:"Blusa off shoulder",c:"Blusas",g:"Dama",v:T(279,"CH,M,G"),nu:1},
+ {n:"Top de tirantes acanalado",c:"Blusas",g:"Dama",v:T(169,"CH,M,G")},
+ {n:"Camisa de mezclilla",c:"Blusas",g:"Dama",v:T(449,"CH,M,G,XG")},
+ {n:"Vestido midi floral",c:"Vestidos",g:"Dama",v:T(549,"CH,M,G"),t:1,a:649},
+ {n:"Vestido camisero de lino",c:"Vestidos",g:"Dama",v:T(599,"CH,M,G")},
+ {n:"Vestido corto de punto",c:"Vestidos",g:"Dama",v:T(429,"CH,M,G"),nu:1},
+ {n:"Vestido largo de tirantes",c:"Vestidos",g:"Dama",v:T(619,"CH,M,G,XG")},
+ {n:"Jeans mom fit",c:"Mezclilla",g:"Dama",v:T(499,"26,28,30,32,34"),t:1},
+ {n:"Jeans wide leg",c:"Mezclilla",g:"Dama",v:T(549,"26,28,30,32,34"),nu:1},
+ {n:"Jeans slim caballero",c:"Mezclilla",g:"Caballero",v:T(529,"28,30,32,34,36,38"),t:1},
+ {n:"Jeans recto clásico",c:"Mezclilla",g:"Caballero",v:T(499,"30,32,34,36,38,40",{"38":30,"40":30})},
+ {n:"Sudadera con capucha básica",c:"Sudaderas",g:"Unisex",v:T(449,"CH,M,G,XG",{XG:30}),t:1},
+ {n:"Sudadera cuello redondo",c:"Sudaderas",g:"Unisex",v:T(399)},
+ {n:"Sudadera crop",c:"Sudaderas",g:"Dama",v:T(379,"CH,M,G"),nu:1},
+ {n:"Pants jogger de felpa",c:"Sudaderas",g:"Unisex",v:T(359)},
+ {n:"Chamarra de mezclilla",c:"Chamarras",g:"Unisex",v:T(749),t:1},
+ {n:"Chamarra rompevientos",c:"Chamarras",g:"Caballero",v:T(649)},
+ {n:"Chaleco acolchado",c:"Chamarras",g:"Unisex",v:T(599),a:699},
+ {n:"Saco de punto largo",c:"Chamarras",g:"Dama",v:T(529,"CH,M,G")},
+ {n:"Falda midi plisada",c:"Faldas y shorts",g:"Dama",v:T(399,"CH,M,G")},
+ {n:"Falda midi degradada",c:"Faldas y shorts",g:"Dama",v:T(419,"CH,M,G"),nu:1},
+ {n:"Short de mezclilla",c:"Faldas y shorts",g:"Dama",v:T(329,"26,28,30,32")},
+ {n:"Conjunto playera y short niño",c:"Niños",g:"Niños",v:T(299,"4,6,8,10,12"),t:1},
+ {n:"Vestido de algodón niña",c:"Niños",g:"Niños",v:T(279,"4,6,8,10,12")},
+ {n:"Sudadera infantil con capucha",c:"Niños",g:"Niños",v:T(329,"4,6,8,10,12")},
+ {n:"Vestido a cuadros niña",c:"Niños",g:"Niños",v:T(289,"4,6,8,10,12")},
+ {n:"Gorra de gabardina",c:"Accesorios",g:"Unisex",v:[["Única",189]]},
+ {n:"Bolsa tote de lona",c:"Accesorios",g:"Dama",v:[["Única",229]],t:1},
+ {n:"Cinturón de piel",c:"Accesorios",g:"Unisex",v:T(279,"85,90,95,100")},
+ {n:"Calcetines pack 3 pares",c:"Accesorios",g:"Unisex",v:[["Chico",129],["Mediano",129],["Grande",139]]},
+ {n:"Tenis blancos clásicos",c:"Calzado",g:"Unisex",v:T(699,"23,24,25,26,27,28")},
+ {n:"Flats de punta",c:"Calzado",g:"Dama",v:T(449,"22,23,24,25,26")},
+ {n:"Sandalias de piso",c:"Calzado",g:"Dama",v:T(349,"22,23,24,25,26"),nu:1},
+ {n:"Botines de piel sintética",c:"Calzado",g:"Dama",v:T(799,"22,23,24,25,26")}
+];
+const slug = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+P.forEach((p,i)=>{p.id=i;p.f=p.f||slug(p.n);p.min=Math.min(...p.v.map(x=>x[1]));});
+
+/* ======== Utilidades ======== */
+const $ = (s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const dinero = n => "$" + n.toLocaleString("es-MX");
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const wa = txt => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(txt)}`;
+$$(".js-wa").forEach(a=>a.href=wa(`Hola ${NEGOCIO}, quiero información.`));
+
+/* Foto: prueba .webp, luego .jpg, y si no hay, muestra ícono */
+function foto(el, ruta, alt, ic){
+  const img = new Image();
+  img.alt = alt; img.loading="lazy"; img.decoding="async";
+  let paso = 0;
+  img.onerror = () => {
+    if(paso++===0){ img.src = `img/${ruta}.jpg`; return; }
+    img.remove();
+    el.insertAdjacentHTML("beforeend",`<div class="falta" role="img" aria-label="${esc(alt)}">${svgIc(ic)}<span>img/${esc(ruta)}.webp</span></div>`);
+  };
+  img.src = `img/${ruta}.webp`;
+  el.appendChild(img);
+}
+$$("[data-foto]").forEach(el=>foto(el, el.dataset.foto, el.dataset.alt, el.dataset.ic));
+
+/* ======== Tarjeta de producto ======== */
+function tarjeta(p){
+  const d = document.createElement("article");
+  d.className = "prod rv";
+  const opts = p.v.map(([t,pr],i)=>`<option value="${i}">${t==="Única"?"Talla única":esc(t)}${new Set(p.v.map(x=>x[1])).size>1?" · "+dinero(pr):""}</option>`).join("");
+  d.innerHTML = `
+    <div class="ph">${p.t?'<span class="etq">Más pedido</span>':p.nu?'<span class="etq nuevo">Nuevo</span>':""}</div>
+    <div class="cuerpo">
+      <span class="cat-n">${esc(p.c)} · ${esc(p.g)}</span>
+      <h3>${esc(p.n)}</h3>
+      <div class="precio"><span class="js-pr">${dinero(p.v[0][1])}</span>${p.a?`<s>${dinero(p.a)}</s>`:""}</div>
+      <div class="ctrl">
+        <label class="sr" for="t${p.id}-${tarjeta.k}">Talla o tamaño</label>
+        <select id="t${p.id}-${tarjeta.k}">${opts}</select>
+        <div class="cant"><button type="button" aria-label="Quitar uno">−</button><input type="number" min="1" max="20" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" aria-label="Agregar uno">+</button></div>
+        <button class="agregar" type="button">Agregar</button>
+      </div>
+    </div>`;
+  tarjeta.k++;
+  foto($(".ph",d), "productos/"+p.f, p.n, icDe(p.c));
+  const sel=$("select",d), inp=$(".cant input",d), [menos,mas]=$$(".cant button",d), btn=$(".agregar",d);
+  sel.onchange=()=>{$(".js-pr",d).textContent=dinero(p.v[sel.value][1]);};
+  menos.onclick=()=>{inp.value=Math.max(1,(+inp.value||1)-1)};
+  mas.onclick=()=>{inp.value=Math.min(20,(+inp.value||1)+1)};
+  btn.onclick=()=>{
+    agregar(p.id,+sel.value,Math.max(1,Math.min(20,+inp.value||1)));
+    btn.textContent="Agregado"; btn.classList.add("ok");
+    setTimeout(()=>{btn.textContent="Agregar";btn.classList.remove("ok")},1400);
+    inp.value=1;
+  };
+  return d;
+}
+tarjeta.k=0;
+
+/* ======== Inicio: categorías y más pedidos ======== */
+const cuenta = c => P.filter(p=>p.c===c).length;
+$(".js-cats").innerHTML = CATS.map(c=>`<a class="cat rv" href="#tienda?cat=${encodeURIComponent(c.n)}"><div class="ph" data-c="${c.f}"></div><b>${c.n}</b><small>${cuenta(c.n)} modelos</small></a>`).join("");
+$$(".js-cats .cat").forEach((a,i)=>foto($(".ph",a),"categorias/"+CATS[i].f,CATS[i].n,CATS[i].ic));
+const masPedidos = $(".js-top");
+P.filter(p=>p.t).slice(0,8).forEach(p=>masPedidos.appendChild(tarjeta(p)));
+
+/* ======== Tienda ======== */
+const st = {cat:"",pub:"",q:"",orden:"",ver:12};
+const filtros = $(".js-filtros");
+filtros.innerHTML = ['Todo',...CATS.map(c=>c.n)].map(c=>`<button type="button" data-c="${c==='Todo'?'':esc(c)}" aria-pressed="false">${esc(c)}</button>`).join("");
+filtros.onclick = e=>{const b=e.target.closest("button"); if(!b)return; st.cat=b.dataset.c; st.ver=12; pintar(); history.replaceState(null,"",st.cat?`#tienda?cat=${encodeURIComponent(st.cat)}`:"#tienda");};
+$(".js-buscar").oninput = e=>{st.q=e.target.value; st.ver=12; pintar();};
+$(".js-pub").onchange = e=>{st.pub=e.target.value; st.ver=12; pintar();};
+$(".js-orden").onchange = e=>{st.orden=e.target.value; pintar();};
+$(".js-mas").onclick = ()=>{st.ver+=12; pintar(true);};
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function lista(){
+  const q = norm(st.q.trim());
+  let r = P.filter(p=>(!st.cat||p.c===st.cat)&&(!st.pub||p.g===st.pub)&&(!q||norm(p.n+" "+p.c+" "+p.g).includes(q)));
+  if(st.orden==="asc") r.sort((a,b)=>a.min-b.min);
+  else if(st.orden==="desc") r.sort((a,b)=>b.min-a.min);
+  else if(st.orden==="az") r.sort((a,b)=>a.n.localeCompare(b.n,"es"));
+  else r.sort((a,b)=>(b.t||0)-(a.t||0)||a.id-b.id);
+  return r;
+}
+function pintar(soloMas){
+  $$("button",filtros).forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===st.cat));
+  const r = lista(), g=$(".js-grid");
+  const desde = soloMas ? g.children.length : 0;
+  if(!soloMas) g.innerHTML="";
+  if(!r.length) g.innerHTML=`<div class="vacio" style="grid-column:1/-1"><h3>No encontramos esa prenda</h3><p>Prueba con otra palabra o escríbenos por WhatsApp y te ayudamos a buscarla.</p></div>`;
+  const nuevos=[];
+  r.slice(desde,st.ver).forEach(p=>{const t=tarjeta(p);g.appendChild(t);nuevos.push(t);});
+  $(".js-res").textContent = r.length ? `${Math.min(st.ver,r.length)} de ${r.length} productos` : "";
+  $(".js-mas").hidden = st.ver>=r.length;
+  revelar(nuevos);
+}
+
+/* ======== Carrito ======== */
+const CLAVE="hilonorte-carrito";
+let carro = [];
+try{carro = JSON.parse(localStorage.getItem(CLAVE))||[]}catch(e){carro=[]}
+carro = carro.filter(it=>P[it.id]&&P[it.id].v[it.t]);
+const guardar=()=>{try{localStorage.setItem(CLAVE,JSON.stringify(carro))}catch(e){}};
+function aviso(t){const a=$(".js-aviso");a.textContent=t;a.classList.add("on");clearTimeout(aviso.t);aviso.t=setTimeout(()=>a.classList.remove("on"),2200);}
+function agregar(id,t,q){
+  const it=carro.find(x=>x.id===id&&x.t===t);
+  if(it) it.q=Math.min(99,it.q+q); else carro.push({id,t,q});
+  guardar(); pintarCarro(); aviso(`${P[id].n} (${P[id].v[t][0]}) agregado`);
+}
+function pintarCarro(){
+  const n = carro.reduce((s,x)=>s+x.q,0), tot = carro.reduce((s,x)=>s+x.q*P[x.id].v[x.t][1],0);
+  const c=$(".js-cuenta"); c.textContent=n; c.hidden=!n;
+  $(".js-total").textContent=dinero(tot);
+  const box=$(".js-items");
+  if(!carro.length){box.innerHTML=`<div class="vacio"><h3>Tu carrito está vacío</h3><p>Agrega prendas desde la tienda.</p><p style="margin-top:14px"><a class="btn btn-pri js-ir" href="#tienda">Ir a la tienda</a></p></div>`;return;}
+  box.innerHTML="";
+  carro.forEach((it,i)=>{
+    const p=P[it.id],[t,pr]=p.v[it.t];
+    const d=document.createElement("div"); d.className="item";
+    d.innerHTML=`<div class="ph"></div><div><b>${esc(p.n)}</b><small>Talla ${esc(t)} · ${dinero(pr)}</small><br><button class="quitar" type="button">Quitar</button></div>
+      <div class="cant"><button type="button" aria-label="Quitar uno">−</button><input type="number" min="1" max="99" value="${it.q}" aria-label="Cantidad de ${esc(p.n)}"><button type="button" aria-label="Agregar uno">+</button></div>`;
+    foto($(".ph",d),"productos/"+p.f,p.n,icDe(p.c));
+    const inp=$("input",d),[m,M]=$$(".cant button",d);
+    const set=v=>{it.q=Math.max(1,Math.min(99,v||1));guardar();pintarCarro();};
+    m.onclick=()=>it.q>1?set(it.q-1):quitar(i); M.onclick=()=>set(it.q+1); inp.onchange=()=>set(+inp.value);
+    $(".quitar",d).onclick=()=>quitar(i);
+    box.appendChild(d);
+  });
+}
+function quitar(i){carro.splice(i,1);guardar();pintarCarro();}
+let ultimoFoco=null;
+function abrir(){ultimoFoco=document.activeElement;$(".js-cajon").classList.add("on");$(".js-cajon").setAttribute("aria-hidden","false");$(".js-velo").classList.add("on");document.body.style.overflow="hidden";setTimeout(()=>$(".js-cerrar").focus(),50);}
+function cerrar(){$(".js-cajon").classList.remove("on");$(".js-cajon").setAttribute("aria-hidden","true");$(".js-velo").classList.remove("on");document.body.style.overflow="";ultimoFoco&&ultimoFoco.focus&&ultimoFoco.focus();}
+$(".js-abrir").onclick=abrir; $(".js-cerrar").onclick=cerrar; $(".js-velo").onclick=cerrar;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$(".js-cajon").classList.contains("on"))cerrar();});
+$(".js-items").addEventListener("click",e=>{if(e.target.closest(".js-ir"))cerrar();});
+$(".js-enviar").onclick=()=>{
+  const err=$(".js-cerr"), nom=$(".js-cnom").value.trim();
+  if(!carro.length){err.textContent="Agrega al menos una prenda.";return;}
+  if(nom.length<2){err.textContent="Escribe tu nombre para apartar el pedido.";$(".js-cnom").focus();return;}
+  err.textContent="";
+  const ent=$('input[name="entrega"]:checked').value;
+  let tot=0;
+  const lineas=carro.map(it=>{const p=P[it.id],[t,pr]=p.v[it.t];tot+=pr*it.q;return `• ${it.q} x ${p.n} (talla ${t}) — ${dinero(pr*it.q)}`;});
+  const msg=`Hola ${NEGOCIO}, quiero hacer este pedido:\n\n${lineas.join("\n")}\n\nTotal: ${dinero(tot)}\nEntrega: ${ent}\nNombre: ${nom}`;
+  window.open(wa(msg),"_blank","noopener");
+};
+
+/* ======== Formulario de contacto ======== */
+$(".js-form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const n=$("#f-nom"),m=$("#f-msg");let ok=true;
+  $("#e-nom").textContent=n.value.trim().length<2?(ok=false,"Escribe tu nombre."):"";
+  $("#e-msg").textContent=m.value.trim().length<5?(ok=false,"Cuéntanos en qué te ayudamos."):"";
+  n.setAttribute("aria-invalid",!!$("#e-nom").textContent); m.setAttribute("aria-invalid",!!$("#e-msg").textContent);
+  if(!ok){(n.value.trim().length<2?n:m).focus();return;}
+  window.open(wa(`Hola ${NEGOCIO}, soy ${n.value.trim()}.\n${m.value.trim()}`),"_blank","noopener");
+});
+
+/* ======== Horario: marca el día de hoy y si está abierto ======== */
+(function(){
+  const H={0:[11,17],1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,20],6:[10,21]};
+  const d=new Date(),dia=d.getDay(),h=d.getHours()+d.getMinutes()/60;
+  const tr=$(`.js-horario tr[data-d="${dia}"]`); tr&&tr.classList.add("hoy");
+  const [a,c]=H[dia]; $(".js-abierto").textContent = h>=a&&h<c ? `Abierto hoy hasta las ${c}:00` : `Hoy de ${a}:00 a ${c}:00`;
+})();
+
+/* ======== Animaciones de entrada (una sola vez) ======== */
+const io = "IntersectionObserver" in window ? new IntersectionObserver(ents=>{
+  let k=0;
+  ents.forEach(en=>{ if(en.isIntersecting){ en.target.style.setProperty("--d",(k++*110)+"ms"); en.target.classList.add("in"); io.unobserve(en.target);} });
+},{rootMargin:"0px 0px -8% 0px",threshold:.08}) : null;
+function revelar(els){ els.forEach(el=>{ if(el.classList.contains("in"))return; io?io.observe(el):el.classList.add("in"); }); }
+
+/* ======== Pestañas por hash ======== */
+const TABS = $$("[data-tab]").map(s=>s.id);
+function abrirTab(){
+  const [h,qs] = (location.hash.slice(1)||"inicio").split("?");
+  const id = TABS.includes(h)?h:"inicio";
+  $$("[data-tab]").forEach(s=>s.classList.toggle("on",s.id===id));
+  $$(".nav a, .tabbar a").forEach(a=>a.getAttribute("href")==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  if(id==="tienda"){
+    const cat = new URLSearchParams(qs||"").get("cat")||"";
+    if(cat!==st.cat || !$(".js-grid").children.length){ st.cat = CATS.some(c=>c.n===cat)?cat:""; st.ver=12; pintar(); }
+  }
+  if(id==="contacto"){ const f=$(".mapa iframe"); if(!f.src) f.src=f.dataset.src; }
+  const sec=$("#"+id);
+  revelar($$(".rv",sec));
+  document.title = (id==="inicio"?"Hilo Norte · Tienda de ropa en [CIUDAD]":`${sec.querySelector("h2")?.textContent||""} · Hilo Norte`);
+}
+addEventListener("hashchange",()=>{abrirTab();window.scrollTo({top:0,behavior:"instant"});});
+pintarCarro();
+abrirTab();
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+const arriba=()=>window.scrollTo({top:0,behavior:'instant'});
+arriba(); addEventListener('load',()=>setTimeout(arriba,0));
+</script>
+</body>
+</html>
