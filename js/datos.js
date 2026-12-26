@@ -5,7 +5,7 @@ const DATOS = {
   "WHATSAPP": "",          // 52 + 10 dígitos, sin espacios. Vacío: WhatsApp deja elegir el contacto
   "CALLE Y NÚMERO": "",
   "COLONIA": "",
-  "CIUDAD": "",
+  "CIUDAD": "Mérida",
   "ESTADO": "",
   "CP": "",
   "AÑO": "",               // año en que abrió la tienda
