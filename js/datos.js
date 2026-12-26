@@ -1,25 +1,27 @@
 /* ======== DATOS DEL NEGOCIO ========
    Llena lo que tengas entre comillas. Lo que dejes vacío se sigue viendo como [MARCADOR]. */
+/* true = tienda ficticia: no se publica dirección ni horario para Google. Con un negocio real, cámbialo a false */
+const MUESTRA = true;
 const NEGOCIO = "Hilo Norte";
 const DATOS = {
   "WHATSAPP": "",          // 52 + 10 dígitos, sin espacios. Vacío: WhatsApp deja elegir el contacto
-  "CALLE Y NÚMERO": "",
-  "COLONIA": "",
+  "CALLE Y NÚMERO": "Calle 60 #000",
+  "COLONIA": "Centro",
   "CIUDAD": "Mérida",
-  "ESTADO": "",
+  "ESTADO": "Yucatán",
   "CP": "",
-  "AÑO": "",               // año en que abrió la tienda
+  "AÑO": "2019",               // año en que abrió la tienda
   "@USUARIO": "",          // usuario de Instagram, con @
-  "ZONA DE ENTREGA": "",
-  "COSTO": "",             // costo de envío
-  "VIGENCIA": "",          // vigencia de la promoción
+  "ZONA DE ENTREGA": "Mérida, dentro del Periférico",
+  "COSTO": "$50",             // costo de envío
+  "VIGENCIA": "Solo este mes",          // vigencia de la promoción
   "FACEBOOK": "",          // enlace completo (https://…)
   "INSTAGRAM": "",         // enlace completo
   "RESEÑAS": "",           // enlace a tus reseñas de Google
-  "MAPA": ""               // dirección completa o coordenadas, tal como las buscas en Google Maps
+  "MAPA": "Centro, Mérida, Yucatán"               // dirección completa o coordenadas, tal como las buscas en Google Maps
 };
 /* Horario por día: 0 = domingo … 6 = sábado. Ejemplo: {1:["10:00","20:00"], 0:null}  (null = cerrado) */
-const HORARIO = null;
+const HORARIO = {1:["10:00","20:00"],2:["10:00","20:00"],3:["10:00","20:00"],4:["10:00","20:00"],5:["10:00","20:00"],6:["10:00","20:00"],0:["11:00","16:00"]};
 /* Promoción: la segunda pieza de esta prenda a mitad de precio. Vacío = sin promoción */
 const PROMO = "playera-basica-cuello-redondo";
 

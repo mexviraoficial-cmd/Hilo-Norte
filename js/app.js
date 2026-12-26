@@ -48,7 +48,7 @@ const llenar = t => t.replace(/\[([^\]]+)\]/g,(m,k)=>DATOS[k]||m);
   const redes=[DATOS.FACEBOOK,DATOS.INSTAGRAM].filter(Boolean); if(redes.length) ld.sameAs=redes;
   const D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   if(HORARIO) ld.openingHoursSpecification=D.map((d,i)=>HORARIO[i]&&{"@type":"OpeningHoursSpecification",dayOfWeek:d,opens:HORARIO[i][0],closes:HORARIO[i][1]}).filter(Boolean);
-  s.textContent=JSON.stringify(ld);
+  if(MUESTRA) s.remove(); else s.textContent=JSON.stringify(ld);
 
   /* Horario: tabla, día de hoy y si está abierto */
   const hoy=new Date(), dia=hoy.getDay();
